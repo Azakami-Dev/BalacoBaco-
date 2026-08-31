@@ -18,7 +18,7 @@ Um assistente / macro de teclado leve, altamente configurável e eficiente, dese
 
 ## 📥 Como Baixar e Usar
 
-1. Acesse a seção de **[Releases](https://github.com/Azakamy/NOME-DO-SEU-REPOSITORIO/releases/latest)** ao lado direito da página.
+1. Acesse a seção de **[Releases][https://github.com/Azakamy/BalacoBaco-/releases/latest](https://github.com/Azakamy/BalacoBaco-/releases/latest)** ao lado direito da página.
 2. Baixe a versão mais recente (`.zip` ou `.exe` ou `.winrar`).
 3. Extraia o conteúdo (caso seja arquivo `.zip`) e execute o software como **Administrador**.
 4. Configure os intervalos e selecione as teclas desejadas (**F1-F12, Numéricos, etc.**) para ativar o macro.
