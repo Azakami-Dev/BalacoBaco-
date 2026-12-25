@@ -23,6 +23,14 @@ Um assistente / macro de teclado leve, altamente configurável e eficiente, dese
 3. Extraia o conteúdo (caso seja `.zip` ou `.rar`) e execute o software como **Administrador**.
 4. Configure os intervalos e selecione as teclas desejadas (**F1-F12, Numéricos, etc.**) para ativar o macro.
 
+### Por que pede Administrador?
+
+Muitos jogos rodam com permissão elevada, e o Windows não deixa um programa comum enviar teclas para eles. Por isso o macro precisa da mesma permissão.
+
+**Requisitos:** Windows 10 ou 11 de 64 bits.
+
+**Feito com:** C# e .NET 8.
+
 ---
 
 ## 🛑 Licença e Termos de Uso
