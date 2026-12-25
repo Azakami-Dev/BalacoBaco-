@@ -16,12 +16,17 @@ Um assistente / macro de teclado leve, altamente configurável e eficiente, dese
 
 ---
 
-## 📥 Como Baixar e Usar
+## 📥 Como Adquirir
 
-1. Acesse a seção de **[Releases](https://github.com/Azakami-Dev/BalacoBaco-/releases/latest)**.
-2. Baixe a versão mais recente (`.zip`, `.rar` ou `.exe`).
-3. Extraia o conteúdo (caso seja `.zip` ou `.rar`) e execute o software como **Administrador**.
-4. Configure os intervalos e selecione as teclas desejadas (**F1-F12, Numéricos, etc.**) para ativar o macro.
+Para adquirir, fale comigo no Discord: **`.azakami`**
+
+O programa funciona com chave de ativação.
+
+### Como usar
+
+1. Extraia o arquivo que você recebeu e abra o programa. O Windows pede permissão de **Administrador**.
+2. Digite a sua chave.
+3. Configure os intervalos e selecione as teclas desejadas (**F1-F12, Numéricos, etc.**) para ativar o macro.
 
 ### Por que pede Administrador?
 
@@ -37,7 +42,7 @@ Muitos jogos rodam com permissão elevada, e o Windows não deixa um programa co
 
 **© Todos os direitos reservados a GEFERSON.**
 
-- **Uso Estritamente Pessoal e Gratuito:** Este software é disponibilizado gratuitamente para uso individual.
+- **Uso Estritamente Pessoal:** Este software é disponibilizado para uso individual, mediante chave de ativação.
 - **Proibida a Venda e Comercialização:** É estritamente proibida a venda, aluguel, redistribuição paga ou qualquer tipo de exploração comercial deste programa ou de seu código.
 - **Proibida a Modificação Sem Autorização:** Fica proibida a alteração, engenharia reversa ou redistribuição deste software sob outro nome sem autorização prévia do autor.
 
@@ -53,4 +58,4 @@ O autor não se responsabiliza por quaisquer penalidades, suspensões ou banimen
 
 ## 📩 Contato e Suporte
 
-Caso encontre falhas, precise de ajuda ou tenha sugestões de novas funções para o software, abra uma **[issue](https://github.com/Azakami-Dev/BalacoBaco-/issues)**.
+Caso encontre falhas, precise de ajuda ou tenha sugestões de novas funções para o software, fale comigo no Discord (**`.azakami`**) ou abra uma **[issue](https://github.com/Azakami-Dev/BalacoBaco-/issues)**.
